@@ -31,7 +31,8 @@ Education:  B.Tech CSE (AI/ML) @ MAIT, New Delhi, Class of 2028
 
 Currently:
   - Intern @ Deloitte India
-  - Co-Founder & CTO @ Evoc Labs
+  - Co-Founder & CTO @ Evoc Labs (leading startup: multiple products, AI services,
+      and freelance/client projects shipped successfully)
       -> multi-tenant AI-powered B2B/D2C SaaS
       -> 20+ merchants in production, ~2,000 daily user sessions
       -> hundreds of concurrent COD orders/day at sub-second API latency
@@ -204,7 +205,7 @@ Working on enterprise software in a large-scale consulting and delivery environm
 <tr><td>
 
 **Co-Founder & CTO — Evoc Labs Pvt. Ltd.** · *Dec 2025 – Present*
-Built and scaled a B2B SaaS platform (Node.js, PostgreSQL, Redis) serving 20+ merchants and ~2,000 daily user sessions, handling hundreds of concurrent COD orders/day at sub-second API latency under campaign traffic spikes. Owned the end-to-end checkout/COD backend (order creation, status updates, reconciliation) using caching, connection pooling and idempotent operations for zero failed transactions across thousands of orders/month.
+Leading a startup that runs multiple products and AI services and has shipped multiple freelance and client projects successfully. Built and scaled a B2B SaaS platform (Node.js, PostgreSQL, Redis) serving 20+ merchants and ~2,000 daily user sessions, handling hundreds of concurrent COD orders/day at sub-second API latency under campaign traffic spikes. Owned the end-to-end checkout/COD backend (order creation, status updates, reconciliation) using caching, connection pooling and idempotent operations for zero failed transactions across thousands of orders/month.
 
 </td></tr>
 <tr><td>
@@ -242,18 +243,18 @@ Built production REST APIs (Node.js, Express) over MongoDB; re-engineered schema
 <td width="50%" valign="top">
 
 ### 🚀 Evoc Labs
-**Multi-tenant AI-powered B2B/D2C SaaS** · *Co-Founder & CTO*
+**Leading AI-first startup: SaaS products and AI services** · *Co-Founder & CTO*
 
-- 20+ merchants and ~2,000 daily sessions in production
-- Redis + connection pooling for sub-second latency under spikes
-- Idempotent checkout/COD workflows with zero failed transactions
+- Running multiple products and AI services in parallel, with 20+ merchants and ~2,000 daily sessions in production
+- Successfully shipped multiple freelance and client projects end to end, from architecture to deployment
+- Redis, connection pooling and idempotent checkout/COD workflows: sub-second latency, zero failed transactions
 
 `Node.js` `PostgreSQL` `Redis` `React`
 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 AgentOS
+### 🧠 [AgentOS](https://github.com/Piyush0000/AgentOS)
 **Multi-tenant AI agent orchestration platform**
 
 - 11-service cluster on GKE; gRPC + Redis FIFO queue routes inference across Gemini and Mistral with zero duplicate token spend
@@ -266,7 +267,7 @@ Built production REST APIs (Node.js, Express) over MongoDB; re-engineered schema
 <tr>
 <td width="50%" valign="top">
 
-### 💸 FinPay
+### 💸 [FinPay](https://github.com/Piyush0000/finpay)
 **Distributed wallet and payment platform**
 
 - 7-service microservices backend (auth, wallet, transaction, worker, notification, analytics) with Saga-pattern rollback-safe transfers
@@ -303,14 +304,45 @@ Built production REST APIs (Node.js, Express) over MongoDB; re-engineered schema
 </td>
 <td width="50%" valign="top">
 
-### 📈 LR21 — Web3 Trading Platform
-**Production Web3 platform, web and mobile**
+### 📈 [LR21 — Trading Engine & Web3 Platform](https://github.com/Piyush0000/blockchain_mining)
+**Trading engine I built, shipped as a published app and website**
 
-- ML-driven trading bot with on-chain execution (BNB Smart Chain)
-- Real-time price feeds, NFT marketplace and DAO governance voting
+- Custom-built trading engine with an ML-driven trading bot and on-chain execution (BNB Smart Chain)
+- Full product published: live website and mobile app, with real-time price feeds, NFT marketplace and DAO governance voting
 - Shared trading logic across React web and React Native mobile
 
 `React` `React Native` `Node.js` `Python` `Web3.js`
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🔬 More From My GitHub
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📞 [Dialyn](https://github.com/Piyush0000/Dialyn_ai_calling_assistant)
+**AI voice-calling API for e-commerce**
+
+- Plug-in API where a natural-sounding voice agent calls customers for order confirmation, COD verification, payment and shipping updates
+- Real-time listen → understand → speak loop with ~0.8s replies; every call logged with outcome, transcript and recording, and sent back to the store by webhook
+
+`Python` `FastAPI` `Pipecat` `Webhooks`
+
+</td>
+<td width="50%" valign="top">
+
+### 🧭 [AssessIQ](https://github.com/Piyush0000/AssessIQ)
+**Conversational assessment recommendation portal**
+
+- Clean-architecture agent that helps recruiters find relevant SHL assessments through natural dialog
+- Hybrid retrieval (FAISS dense + BM25 sparse) grounding Gemini responses in a validated JSON schema
+
+`FastAPI` `FAISS` `BM25` `Gemini`
 
 </td>
 </tr>
@@ -364,7 +396,7 @@ Built production REST APIs (Node.js, Express) over MongoDB; re-engineered schema
 ## 🤝 Community
 
 - 🌱 Open source contributor: **GSSoC**, **SWoC**, **IWOC**
-- 🎓 Member of **Startup Sphere, MAIT**
+- 🎓 LEAD OF  **GDG, MAIT**
 - 🧑‍🏫 Mentoring early-stage builders and reviewing system architecture
 
 ---
