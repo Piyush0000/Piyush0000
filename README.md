@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:020617,40:0f172a,100:111827&text=Piyush%20Rathore&fontSize=64&fontColor=e2e8f0&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20System%20Design%20%7C%20AI%2FML&descAlignY=58&descSize=20&stroke=38bdf8&strokeWidth=1"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=21&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=900&lines=Intern+%40+Deloitte+India;Co-Founder+%26+CTO+%40+Evoc+Labs+%E2%80%94+20%2B+merchants+in+production;Designing+high-scale+distributed+systems+and+enterprise-grade+apps;Top+4+%2F+500%2B+National+Hackathon+Finalist"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=21&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=900&lines=Intern+%40+Deloitte+India;Designing+high-scale+distributed+systems+and+enterprise-grade+apps;Top+4+%2F+500%2B+National+Hackathon+Finalist"/>
 
 <br/>
 
@@ -31,11 +31,6 @@ Education:  B.Tech CSE (AI/ML) @ MAIT, New Delhi, Class of 2028
 
 Currently:
   - Intern @ Deloitte India
-  - Co-Founder & CTO @ Evoc Labs (leading startup: multiple products, AI services,
-      and freelance/client projects shipped successfully)
-      -> multi-tenant AI-powered B2B/D2C SaaS
-      -> 20+ merchants in production, ~2,000 daily user sessions
-      -> hundreds of concurrent COD orders/day at sub-second API latency
 
 Focus:
   - System design & distributed architecture
@@ -182,16 +177,13 @@ Explainability, guardrails and sandboxing around anything non-deterministic.
 flowchart LR
     A["TheBookShelves<br/>Full Stack Intern<br/>Jul-Oct 2025"]:::stage
     B["Oriental Solutions<br/>SDE Intern<br/>Dec 2025-Jan 2026"]:::stage
-    C["Evoc Labs<br/>Co-Founder & CTO<br/>Dec 2025-Present"]:::flagship
     D["Delhi School of Mgmt<br/>Web Dev Intern<br/>Feb-Mar 2026"]:::stage
     E["Modulus Seventeen<br/>Full Stack Intern<br/>Aug-Sep 2026"]:::stage
     F["Deloitte India<br/>Intern<br/>Oct 2026-Present"]:::current
 
-    A --> B --> C
-    C --> D --> E --> F
+    A --> B --> D --> E --> F
 
     classDef stage fill:#111827,stroke:#64748b,stroke-width:1.5px,color:#cbd5e1
-    classDef flagship fill:#0a2540,stroke:#38bdf8,stroke-width:3px,color:#38bdf8
     classDef current fill:#1e1b4b,stroke:#f97316,stroke-width:3px,color:#fbbf24
 ```
 
@@ -200,12 +192,6 @@ flowchart LR
 
 **Intern — Deloitte India** · *Oct 2026 – Present*
 Working on enterprise software in a large-scale consulting and delivery environment, applying system design and engineering fundamentals to real client-grade problems.
-
-</td></tr>
-<tr><td>
-
-**Co-Founder & CTO — Evoc Labs Pvt. Ltd.** · *Dec 2025 – Present*
-Leading a startup that runs multiple products and AI services and has shipped multiple freelance and client projects successfully. Built and scaled a B2B SaaS platform (Node.js, PostgreSQL, Redis) serving 20+ merchants and ~2,000 daily user sessions, handling hundreds of concurrent COD orders/day at sub-second API latency under campaign traffic spikes. Owned the end-to-end checkout/COD backend (order creation, status updates, reconciliation) using caching, connection pooling and idempotent operations for zero failed transactions across thousands of orders/month.
 
 </td></tr>
 <tr><td>
@@ -242,18 +228,6 @@ Built production REST APIs (Node.js, Express) over MongoDB; re-engineered schema
 <tr>
 <td width="50%" valign="top">
 
-### 🚀 Evoc Labs
-**Leading AI-first startup: SaaS products and AI services** · *Co-Founder & CTO*
-
-- Running multiple products and AI services in parallel, with 20+ merchants and ~2,000 daily sessions in production
-- Successfully shipped multiple freelance and client projects end to end, from architecture to deployment
-- Redis, connection pooling and idempotent checkout/COD workflows: sub-second latency, zero failed transactions
-
-`Node.js` `PostgreSQL` `Redis` `React`
-
-</td>
-<td width="50%" valign="top">
-
 ### 🧠 [AgentOS](https://github.com/Piyush0000/AgentOS)
 **Multi-tenant AI agent orchestration platform**
 
@@ -263,8 +237,6 @@ Built production REST APIs (Node.js, Express) over MongoDB; re-engineered schema
 `Next.js` `Express` `Python` `gRPC` `GKE` `Redis`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 💸 [FinPay](https://github.com/Piyush0000/finpay)
@@ -277,6 +249,8 @@ Built production REST APIs (Node.js, Express) over MongoDB; re-engineered schema
 `Node.js` `MongoDB` `Redis` `BullMQ` `Microservices`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🎟️ CodeSpirit
@@ -288,8 +262,6 @@ Built production REST APIs (Node.js, Express) over MongoDB; re-engineered schema
 `Node.js` `React` `React Native` `MongoDB` `Redis` `Socket.io`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### ⚡ Power Line Fault Detection
@@ -302,6 +274,8 @@ Built production REST APIs (Node.js, Express) over MongoDB; re-engineered schema
 `TensorFlow.js` `Socket.io` `MERN`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 📈 [LR21 — Trading Engine & Web3 Platform](https://github.com/Piyush0000/blockchain_mining)
@@ -312,6 +286,9 @@ Built production REST APIs (Node.js, Express) over MongoDB; re-engineered schema
 - Shared trading logic across React web and React Native mobile
 
 `React` `React Native` `Node.js` `Python` `Web3.js`
+
+</td>
+<td width="50%" valign="top">
 
 </td>
 </tr>
